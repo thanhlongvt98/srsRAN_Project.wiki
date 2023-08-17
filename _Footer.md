@@ -17,3 +17,7 @@
 * ngap_impl.cpp: define actual implementation of ngap interface
 * ngap_context.h: define ngap_context_t
 * procedures/: implementation of ngap procedure in 3GPP TS 38.413 version 15.0.0 Release 15
+### lib/rrc
+### lib/pdcp
+### lib/f1ap-cu
+### lib/e1ap-cu-cp
